@@ -1,6 +1,9 @@
 # CHANGELOG
 
 The changelog for [KommunicateCore-iOS-SDK](https://github.com/Kommunicate-io/KommunicateCore-iOS-SDK). Also see the [releases](https://github.com/Kommunicate-io/KommunicateCore-iOS-SDK/releases) on Github.
+## [1.3.4] 2026-12-11
+- Removed user ID prefix from attachment file names
+
 ## [1.3.3] 2026-11-05
 - Voice mode STT and TTS APIs
 - Internal notes included in message history when `MessageListRequest.includeHiddenMessages` is `YES`
